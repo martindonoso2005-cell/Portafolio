@@ -18,7 +18,7 @@ El portafolio muestra todos los trabajos en una sola grilla, ordenados por unida
 | Entrega 2 | [Adivinar Sonido](https://martindonoso2005-cell.github.io/Juego-Adivinar-Sonido/) |
 | Entrega 3 | [Sintetizador en Max/MSP](https://martindonoso2005-cell.github.io/sintetizador/) |
 | Entrega 4 · Datos | [Sonificador de Datos](https://martindonoso2005-cell.github.io/Sonficador-de-datos/) |
-| Entrega 4 · Imagen | [Sonificador de Imágenes](https://martindonoso2005-cell.github.io/Sonificador-2.0/) |
+| Entrega 4 · Imagen | [Sonificador de Imágenes](https://martindonoso2005-cell.github.io/Sonificador-imagenes/) |
 | Proyecto Unidad 1 | [Cofre Sonoro Minecraft](https://martindonoso2005-cell.github.io/Cofre-Sonoro-Minecraft/) |
 
 ### Unidad 2 · Interfaces Físicas
