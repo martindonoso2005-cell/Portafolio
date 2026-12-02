@@ -8,7 +8,7 @@
 Portafolio web con estética arcade retro (pixel art y fuente *Press Start 2P*) que reúne mis proyectos de diseño de interfaces: interfaces físicas, sonoras, de realidad aumentada y virtual, y visión por computador. Cada proyecto es una "ventana" que abre su página.
 
 ## Proyectos por unidad
-El portafolio muestra los trabajos agrupados por unidad, en orden de entrega, con un menú fijo para saltar a cada una (`#unidad-1`, `#unidad-2`, `#unidad-3`).
+El portafolio muestra todos los trabajos en una sola grilla, ordenados por unidad y por entrega. Los botones **U1 Sonoras** (cian), **U2 Físicas** (rosado) y **U3 Gráficas** (verde) resaltan con su color los trabajos de esa unidad y atenúan el resto; al tocarlo de nuevo se quita el resaltado. Un enlace como `#unidad-2` abre el portafolio con esa unidad ya resaltada.
 
 ### Unidad 1 · Interfaces Sonoras
 | Entrega | Proyecto |
