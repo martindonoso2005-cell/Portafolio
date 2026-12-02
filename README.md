@@ -7,22 +7,33 @@
 ## Descripción
 Portafolio web con estética arcade retro (pixel art y fuente *Press Start 2P*) que reúne mis proyectos de diseño de interfaces: interfaces físicas, sonoras, de realidad aumentada y virtual, y visión por computador. Cada proyecto es una "ventana" que abre su página.
 
-## Proyectos
-| Proyecto | Tipo |
+## Proyectos por unidad
+El portafolio muestra los trabajos agrupados por unidad, en orden de entrega, con un menú fijo para saltar a cada una (`#unidad-1`, `#unidad-2`, `#unidad-3`).
+
+### Unidad 1 · Interfaces Sonoras
+| Entrega | Proyecto |
 |---|---|
-| [66 millones de años: el último vuelo](https://martindonoso2005-cell.github.io/el-ultimo-vuelo/) | Proyecto final Unidad 3 · Realidad virtual |
-| [Anime Emotion & Hand Music](https://martindonoso2005-cell.github.io/mediapipe-anime-emotion/) | Visión por computador |
-| [Sendero de Unicornios VR](https://martindonoso2005-cell.github.io/vr-sendero-unicornios/) | Realidad virtual |
-| [CTRL-02 Controlador MIDI](https://martindonoso2005-cell.github.io/Interfaz-Midi/) | Interfaz física |
-| [Robot Face](https://martindonoso2005-cell.github.io/Portafolio/robotface/) | Interfaz física con IA |
-| [Botella UAI en Realidad Aumentada](https://martindonoso2005-cell.github.io/Portafolio/realidad-aumentada/) | Realidad aumentada |
-| [Cofre Sonoro Minecraft](https://martindonoso2005-cell.github.io/Cofre-Sonoro-Minecraft/) | Interfaz física |
-| [Juego de Salto por Voz](https://martindonoso2005-cell.github.io/juego/) | Juego por voz |
-| [Adivinar Sonido](https://martindonoso2005-cell.github.io/Juego-Adivinar-Sonido/) | Juego sonoro |
-| [Sonificador de Datos](https://martindonoso2005-cell.github.io/Sonficador-de-datos/) | Sonificación |
-| [Sintetizador en Max/MSP](https://martindonoso2005-cell.github.io/sintetizador/) | Síntesis sonora |
-| [Interfaz Electrodoméstico](https://martindonoso2005-cell.github.io/Interfaz-electrodomestico/) | Análisis de interfaz |
-| [Sonificador 2.0](https://martindonoso2005-cell.github.io/Sonificador-2.0/) | Sonificación de imágenes |
+| Entrega 1 | [Interfaz Electrodoméstico](https://martindonoso2005-cell.github.io/Interfaz-electrodomestico/) |
+| Ejercicio de voz | [Juego de Salto por Voz](https://martindonoso2005-cell.github.io/juego/) |
+| Entrega 2 | [Adivinar Sonido](https://martindonoso2005-cell.github.io/Juego-Adivinar-Sonido/) |
+| Entrega 3 | [Sintetizador en Max/MSP](https://martindonoso2005-cell.github.io/sintetizador/) |
+| Entrega 4 · Datos | [Sonificador de Datos](https://martindonoso2005-cell.github.io/Sonficador-de-datos/) |
+| Entrega 4 · Imagen | [Sonificador 2.0](https://martindonoso2005-cell.github.io/Sonificador-2.0/) |
+| Proyecto Unidad 1 | [Cofre Sonoro Minecraft](https://martindonoso2005-cell.github.io/Cofre-Sonoro-Minecraft/) |
+
+### Unidad 2 · Interfaces Físicas
+| Entrega | Proyecto |
+|---|---|
+| Entrega 1 | [CTRL-02 Controlador MIDI](https://martindonoso2005-cell.github.io/Interfaz-Midi/) |
+| Entrega 2 | [Robot Face](https://martindonoso2005-cell.github.io/Portafolio/robotface/) |
+
+### Unidad 3 · Interfaces Gráficas
+| Entrega | Proyecto |
+|---|---|
+| Módulo 01 · MediaPipe | [Anime Emotion & Hand Music](https://martindonoso2005-cell.github.io/mediapipe-anime-emotion/) |
+| Módulo 02 · AR.js | [Botella UAI en Realidad Aumentada](https://martindonoso2005-cell.github.io/Portafolio/realidad-aumentada/) |
+| Módulo 03 · A-Frame | [Sendero de Unicornios VR](https://martindonoso2005-cell.github.io/vr-sendero-unicornios/) |
+| Proyecto final | [66 millones de años: el último vuelo](https://martindonoso2005-cell.github.io/el-ultimo-vuelo/) |
 
 ## Estructura
 - `index.html`: la página principal. Los proyectos que ven los visitantes están en la lista `DEFAULT_PROJECTS`.
@@ -33,6 +44,6 @@ Portafolio web con estética arcade retro (pixel art y fuente *Press Start 2P*) 
 - `servidor/worker.js`: intermediario de Cloudflare que guarda la clave de Claude para Robot Face (no contiene secretos).
 
 ## Cómo agregar un proyecto
-Agrega una entrada a `DEFAULT_PROJECTS` en `index.html` con un `id` nuevo, el título, el enlace, la portada (en `img/`), una descripción corta y la categoría.
+Agrega una entrada a `DEFAULT_PROJECTS` en `index.html` con un `id` nuevo, el título, el enlace, la portada (en `img/`), una descripción corta y la categoría. Luego agrega su `id` a la lista `UBICACION` con su unidad y etapa: el orden de esa lista es el orden en que aparece dentro de la unidad.
 
 El **modo gestor** (se abre con **Alt + A**) solo guarda cambios en tu propio navegador; para que todos los vean hay que editar `index.html` y subirlo a GitHub.
